@@ -3,7 +3,7 @@ import typing
 import settings
 
 
-class FactorioSettings(settings.Group):
+class FactorioSpaceAgeSettings(settings.Group):
     class Executable(settings.UserFilePath):
         is_exe = True
 

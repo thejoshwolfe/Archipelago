@@ -6,7 +6,7 @@ from collections import defaultdict
 from BaseClasses import Region, Location, Item, Tutorial, ItemClassification
 from worlds.AutoWorld import World, WebWorld
 
-from .settings import FactorioSettings
+from .settings import FactorioSpaceAgeSettings
 from .Options import FactorioOptions, option_groups
 from .data.generated_ids import (
     ap_item_name_to_id, ap_location_name_to_id,
@@ -66,7 +66,7 @@ class Factorio(World):
     required_client_version = (0, 6, 6)
 
     web = FactorioWeb()
-    settings: typing.ClassVar[FactorioSettings]
+    settings: typing.ClassVar[FactorioSpaceAgeSettings]
     options_dataclass = FactorioOptions
     options: FactorioOptions
 

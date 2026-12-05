@@ -20,7 +20,7 @@ from CommonClient import ClientCommandProcessor, CommonContext, logger, server_l
 from MultiServer import mark_raw
 from NetUtils import ClientStatus, NetworkItem, JSONtoTextParser, JSONMessagePart
 from Utils import async_start, get_file_safe_name, is_windows, Version, format_SI_prefix, get_text_between, user_path
-from .settings import FactorioSettings
+from .settings import FactorioSpaceAgeSettings
 from settings import get_settings
 from worlds import network_data_package
 from .data.ap_data import __version__
@@ -597,10 +597,10 @@ class FactorioJSONtoTextParser(JSONtoTextParser):
 
 factorio_server_logger = logging.getLogger("FactorioServer")
 factorio_server_logger.setLevel(logging.INFO)
-settings: FactorioSettings = get_settings().factorio_options
+settings: FactorioSpaceAgeSettings = get_settings().factorio_space_age_options
 if os.path.samefile(settings.executable, sys.executable):
     selected_executable = settings.executable
-    settings.executable = FactorioSettings.executable  # reset to default
+    settings.executable = FactorioSpaceAgeSettings.executable  # reset to default
     raise Exception(f"Factorio Client was set to run itself {selected_executable}, aborting process bomb.")
 
 executable = settings.executable
