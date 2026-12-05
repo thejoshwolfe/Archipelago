@@ -8,6 +8,7 @@
     * Now includes Tips and Tricks tutorials for creating space platforms and inserting into the ocean.
     * Other bugfixes listed here: https://mods.factorio.com/mod/aquilo-orbit-start/changelog
 * Added logical dependencies (enabled by default) for `starting_planet: aquilo_orbit` to make additional space platforms and craft cargo bays before automating logistic science.
+* Added better error messages for some startup errors in the Client. Thanks Ginja and Teledahn for helping triage issues in Discord.
 
 ## 4.0.2
 
