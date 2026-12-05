@@ -7,7 +7,6 @@
       "min": 0,
       "max": 0
     }],
-    "heating_energy": "200kW",
     "crafting_categories": ["crushing"]
   }},
   "asteroid-collector": {"aos-basic-asteroid-collector": {
@@ -3985,7 +3984,7 @@
     },
     "space-platform": {
       "unit": {
-        "count": 200,
+        "count": 50,
         "time": 30,
         "ingredients": [
           ["automation-science-pack", 1],

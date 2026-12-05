@@ -357,15 +357,15 @@ def generate_mod(
         "description": "Integration client for the Archipelago Randomizer",
         "factorio_version": "2.1",
         "dependencies": [
-            "quality >= 2.1.20",
-            "space-age >= 2.1.20",
+            "quality >= 2.1.25",
+            "space-age >= 2.1.25",
             "+ respawn-to-any-planet >= 0.2.0",
         ]
     }
     if starting_planet in {names.vulcanus, names.gleba, names.fulgora}:
-        info["dependencies"].append("any-planet-start = 1.2.4")
+        info["dependencies"].append("any-planet-start = 1.2.7")
     elif starting_planet == "aquilo_orbit":
-        info["dependencies"].append("aquilo-orbit-start = 1.2.0")
+        info["dependencies"].append("aquilo-orbit-start = 1.4.0")
     else:
         info["dependencies"].append("! aquilo-orbit-start")
     mod.writing_tasks.append(lambda: (versioned_mod_name + "/info.json",
