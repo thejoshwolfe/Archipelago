@@ -1,5 +1,14 @@
 # Factorio: Space Age apworld Changelog
 
+## 5.0.0
+
+* (BREAKING) Uses the `host.yaml` setting group `factorio_space_age_options` instead of `factorio_options`. To migrate, I recommend simply copying the contents of the `factorio_options:` group into `factorio_space_age_options:`. [#32](https://github.com/thejoshwolfe/Archipelago/issues/32)
+* Factorio 2.1.x is marked stable, so this apworld release is no longer flagged as a pre-release. If you didn't read the "MAJOR FEATURE" from 4.0.0, please do so.
+* Upgrade aquilo-orbit-start version, which is used for `starting_planet: aquilo_orbit`:
+    * Now includes Tips and Tricks tutorials for creating space platforms and inserting into the ocean.
+    * Other bugfixes listed here: https://mods.factorio.com/mod/aquilo-orbit-start/changelog
+* Added logical dependencies (enabled by default) for `starting_planet: aquilo_orbit` to make additional space platforms and craft cargo bays before automating logistic science.
+
 ## 4.0.2
 
 * Upgrade dependency aquilo-orbit-start to version 1.2.0, which is used for `starting_planet: aquilo_orbit`. https://mods.factorio.com/mod/aquilo-orbit-start/changelog
