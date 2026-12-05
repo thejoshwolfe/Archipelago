@@ -131,6 +131,8 @@ class FactorioData:
         storing_seeds_is_good_eough: bool,
         lightning_schmightning: bool,
         solar_panels_into_darkness: bool,
+        one_space_platform_is_good_enough: bool,
+        hub_storage_is_good_enough: bool,
         slow_inserter_is_good_enough: bool,
         assembling_machine_1_is_good_enough: bool,
         direct_pipes_is_good_enough: bool,
@@ -1472,6 +1474,11 @@ class FactorioData:
                         if not burner_mining_drill_is_good_enough:
                             # Require electric mining drills to get out of the early game.
                             recipe_exprs.append(fmt_access_item(names.electric_mining_drill))
+                    if self.starting_planet == "aquilo_orbit" and item_name == names.logistic_science_pack and fmt_automate_or_access is fmt_automate_item:
+                        if not one_space_platform_is_good_enough:
+                            recipe_exprs.append(fmt_access_item(names.space_platform_starter_pack))
+                        if not hub_storage_is_good_enough:
+                            recipe_exprs.append(fmt_access_item(names.cargo_bay))
                     if item_name == names.advanced_circuit and names.assembling_machine_2 in recipe.machines and fmt_automate_or_access is fmt_automate_item:
                         # Require faster machines to get through the blue science phase of the game.
                         if not slow_inserter_is_good_enough:

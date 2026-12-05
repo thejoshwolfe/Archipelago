@@ -585,6 +585,8 @@ class Factorio(World):
             storing_seeds_is_good_eough=         not self.options.require_seed_disposal,
             lightning_schmightning=              not self.options.require_lightning_rod.value,
             solar_panels_into_darkness=          not self.options.require_dark_power.value,
+            one_space_platform_is_good_enough=   not self.options.require_space_platforms,
+            hub_storage_is_good_enough=          not self.options.require_cargo_bays,
             slow_inserter_is_good_enough=        not self.options.require_fast_inserter.value,
             assembling_machine_1_is_good_enough= not self.options.require_assembling_machine_2.value,
             direct_pipes_is_good_enough=         not self.options.require_fluid_handling.value,

@@ -524,6 +524,18 @@ class LogicDarkPower(DefaultOnToggle):
     """
 
 @auto_group
+class LogicSpacePlatforms(DefaultOnToggle):
+    """
+    When starting_planet is aquilo_orbit, logically require creating more space platforms to automate logistic science pack (green science).
+    """
+
+@auto_group
+class LogicCargoBay(DefaultOnToggle):
+    """
+    When starting_planet is aquilo_orbit, logically require crafting cargo bays to automate logistic science pack (green science).
+    """
+
+@auto_group
 class LogicFastInserter(DefaultOnToggle):
     """
     Logically require fast inserters to automate advanced circuits.
@@ -861,6 +873,8 @@ class FactorioOptions(PerGameCommonOptions):
     require_gleba_for_spoilage: LogicSpoilage
     require_seed_disposal: LogicSeedDisposal
     require_dark_power: LogicDarkPower
+    require_space_platforms: LogicSpacePlatforms
+    require_cargo_bays: LogicCargoBay
     require_fast_inserter: LogicFastInserter
     require_assembling_machine_2: LogicAssemblingMachine2
     require_fluid_handling: LogicFluidHandling
